@@ -1,13 +1,13 @@
 {
   "fuente": "BROU",
   "url": "https://www.brou.com.uy/cotizaciones",
-  "actualizado": "2026-12-18T21:02:45.449Z",
+  "actualizado": "2026-12-21T20:09:42.824Z",
   "billete": {
     "compra": 40.2,
-    "venta": 42.7
+    "venta": 42.6
   },
   "ebrou": {
     "compra": 40.7,
-    "venta": 42.2
+    "venta": 42.1
   }
 }
